@@ -1,7 +1,7 @@
-
+`[OPEN GOOGLE SEARCH](intent://com.sika524.android.quickshortcut/#Intent;scheme=android-app;end)`
 [OPEN GALAXY APPS](https://www.samsung.com/fr/apps/galaxy-store/)
 
-[OPEN GOOGLE SEARCH APP](intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end)
+[OPEN GOOGLE SEARCH APP](intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end 'Google search')
 
 [OPEN SETTINGS](intent://com.android.settings/#Intent;scheme=android-app;end)
 
