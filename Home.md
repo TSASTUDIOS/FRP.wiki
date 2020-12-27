@@ -1,3 +1,4 @@
+
 [OPEN GALAXY APPS](https://www.samsung.com/fr/apps/galaxy-store/)
 
 [OPEN GOOGLE SEARCH APP](intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end)
